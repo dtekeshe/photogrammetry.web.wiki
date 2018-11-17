@@ -1,4 +1,4 @@
-# Point Location Create Read Update Delete (CRUD)
+# Point Location Create Read Update Delete
 - The Point Location Window to have:
 
 1. CREATE
